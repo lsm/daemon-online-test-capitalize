@@ -1,0 +1,11 @@
+{
+  "name": "daemon-online-test-capitalize",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node node_modules/.bin/vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}
